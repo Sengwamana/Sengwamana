@@ -28,9 +28,18 @@ jobs:
       - name: Install
         run: npm ci
 
+      - name: Verify PROFILE_TOKEN secret
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: |
+          if [ -z "$PROFILE_TOKEN" ]; then
+            echo "::error::PROFILE_TOKEN repository secret is missing. Add a GitHub token that can read your private contributions before running this workflow."
+            exit 1
+          fi
+
       - name: Fetch GitHub data
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: npm run fetch
 
       - name: Render cards and README
