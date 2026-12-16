@@ -4,6 +4,11 @@
   "role": "Full-stack engineer building Africa's digital future",
   "location": "Kigali, Rwanda",
   "photo": "profile/avatar.png",
+  "photoCrop": {
+    "x": 0.2,
+    "y": 0,
+    "size": 0.6
+  },
   "about": [
     {
       "message": "building cinematic web experiences at Ice Tech Rwanda",
