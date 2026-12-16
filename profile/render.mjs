@@ -73,16 +73,6 @@ const THEMES = {
     muted: '#A98F8B',
     accent: '#FF5A5E',
     shades: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    photo: [
-      '#24100F',
-      '#3A0C10',
-      '#5A0D12',
-      '#7A1016',
-      '#9A1218',
-      '#BF1218',
-      '#E1141A',
-      '#FF5A5E'
-    ],
     languages: [
       '#FF5A5E',
       '#F23B40',
@@ -561,6 +551,8 @@ async function renderHeader(theme) {
   const photoW = 40 * photoPitch - photoGap;
   const photoX = 56;
   const photoY = Math.round((h - photoW) / 2);
+  // Keep the portrait in the light palette on both cards so the face stays clear on the dark card.
+  const photoShades = THEMES.light.photo;
 
   let photo = `<g transform="translate(${photoX},${photoY})">`;
   for (let y = 0; y < 40; y += 1) {
@@ -568,7 +560,7 @@ async function renderHeader(theme) {
       const level = photoLevel(pixels[y * 40 + x] ?? 255);
       const wave = ((x + y) / 78) * 0.7 + ((x * 0.37 + y * 0.61) % 1) * 0.14;
       const delay = 0.06 + wave;
-      photo += `<rect class="sq" ${animStyle(delay)} x="${x * photoPitch}" y="${y * photoPitch}" width="${photoCell}" height="${photoCell}" rx="2" fill="${theme.photo[level]}"/>`;
+      photo += `<rect class="sq" ${animStyle(delay)} x="${x * photoPitch}" y="${y * photoPitch}" width="${photoCell}" height="${photoCell}" rx="2" fill="${photoShades[level]}"/>`;
     }
   }
   photo += '</g>';

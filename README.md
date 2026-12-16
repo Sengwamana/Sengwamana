@@ -21,18 +21,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers on a log scale: 860 commits, 120 pull requests, 34 issues, 232 stars, 215 public repositories. Sample data." width="49%">
+  <img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers on a log scale: 229 commits, 0 pull requests, 0 issues, 142 stars, 71 public repositories." width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-light.svg" alt="Top languages as a 10 by 10 grid where each square is one percent: TypeScript 40%, JavaScript 25%, Python 12%, Solidity 8%, HTML 7%, CSS 5%, Rust 3%. Sample data." width="49%">
+  <img src="profile/cards/languages-light.svg" alt="Top languages as a 10 by 10 grid where each square is one percent: PHP 51%, Blade 15%, JavaScript 12%, HTML 7%, CSS 6%, TypeScript 3%, Python 2%, SCSS 2%, Less 1%, Vue 1%." width="49%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Full year contribution graph. 870 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak 4 days. Longest streak 32 days (Aug 13, 2026 - Sep 13, 2026), highlighted square by square. Sample data." width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Full year contribution graph. 696 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak 1 days. Longest streak 6 days (Aug 23, 2026 - Aug 28, 2026), highlighted square by square." width="100%">
 </picture>
 
 <picture>
