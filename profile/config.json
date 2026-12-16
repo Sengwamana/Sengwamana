@@ -1,0 +1,92 @@
+{
+  "username": "Sengwamana",
+  "name": "EMERAN",
+  "role": "Full-stack engineer building Africa's digital future",
+  "location": "Kigali, Rwanda",
+  "photo": "profile/avatar.png",
+  "about": [
+    {
+      "message": "building cinematic web experiences at Ice Tech Rwanda",
+      "date": "today"
+    },
+    {
+      "message": "learning deeper Web3 and AI systems for African products",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Global Line Safaris tourism platform",
+      "date": "last month"
+    },
+    {
+      "message": "started building in public and never looked back",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Python",
+    "Solidity",
+    "Rust",
+    "Tailwind CSS",
+    "React Native",
+    "Git",
+    "Linux",
+    "Docker",
+    "Hardhat"
+  ],
+  "projects": [
+    {
+      "name": "Global-Line-Safaris",
+      "link": "https://github.com/Sengwamana/Global-Line-Safaris",
+      "description": "Premium tourism website and CMS for a Rwanda-based safari company.",
+      "language": "TypeScript",
+      "tags": [
+        "nextjs",
+        "tourism",
+        "cms"
+      ]
+    },
+    {
+      "name": "Next-E-Commerce",
+      "link": "https://github.com/Sengwamana/Next-E-Commerce",
+      "description": "Full-stack e-commerce app built with Next.js and TypeScript.",
+      "language": "TypeScript",
+      "tags": [
+        "nextjs",
+        "ecommerce"
+      ]
+    },
+    {
+      "name": "Mern-Estate",
+      "link": "https://github.com/Sengwamana/Mern-Estate",
+      "description": "Real estate marketplace built with the MERN stack.",
+      "language": "JavaScript",
+      "tags": [
+        "mern",
+        "real-estate"
+      ]
+    },
+    {
+      "name": "afrifama-site",
+      "link": "https://github.com/Sengwamana/afrifama-site",
+      "description": "Marketing website for a Kenyan poultry and feeds brand.",
+      "language": "TypeScript",
+      "tags": [
+        "nextjs",
+        "tailwind"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/ice_tech_rwanda",
+    "github": "https://github.com/Sengwamana",
+    "linkedin": "https://www.linkedin.com/in/sengwamana-emeran",
+    "email": "mailto:sengwamanaemeran@gmail.com"
+  }
+}
