@@ -21,7 +21,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers on a log scale: 231 commits, 0 pull requests, 0 issues, 142 stars, 72 public repositories." width="49%">
+  <img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers on a log scale: 232 commits, 0 pull requests, 0 issues, 142 stars, 72 public repositories." width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -32,7 +32,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Full year contribution graph. 698 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak 1 days. Longest streak 6 days (Aug 23, 2026 - Aug 28, 2026), highlighted square by square." width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Full year contribution graph. 699 contributions from Dec 14, 2025 to Dec 16, 2026. Current streak 1 days. Longest streak 6 days (Aug 23, 2026 - Aug 28, 2026), highlighted square by square." width="100%">
 </picture>
 
 <picture>
