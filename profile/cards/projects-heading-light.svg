@@ -22,11 +22,11 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 @keyframes sweep{0%,8%{opacity:0;transform:translateX(0)}11%{opacity:1}24%{opacity:1;transform:translateX(var(--sw))}25%,100%{opacity:0;transform:translateX(var(--sw))}}
 @media (prefers-reduced-motion:reduce){.sq,.flip,.drop,.fade,.draw,.sweep,.graph{animation:none!important}.sq,.flip,.drop,.fade{opacity:1!important;transform:none!important}.draw{opacity:1!important;stroke-dashoffset:0!important}.sweep{opacity:0!important}.graph{opacity:.3!important}.graph-soft{opacity:.45!important}}
 </style></defs>
-<rect x="0" y="0" width="1280" height="112" rx="18" fill="#FBF3EC"/>
-<rect x="0.5" y="0.5" width="1279" height="111" rx="17.5" fill="none" stroke="#EAD3CC"/>
-<defs><pattern id="bgGrid-light" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#EAD3CC" stroke-opacity="0.22" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1280" height="112" rx="18" fill="#F6F6F8"/>
+<rect x="0.5" y="0.5" width="1279" height="111" rx="17.5" fill="none" stroke="#E3E6ED"/>
+<defs><pattern id="bgGrid-light" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E3E6ED" stroke-opacity="0.22" stroke-width="1"/></pattern></defs>
 <rect x="1" y="1" width="1278" height="110" rx="17" fill="url(#bgGrid-light)"/><g class="fade" style="--d:0.100s">
-<text x="60" y="62" font-size="22" fill="#1E0B0C" letter-spacing="3">PROJECTS</text>
-<text x="1220" y="62" font-size="14" fill="#7A5E5A" text-anchor="end">4 repositories</text>
-</g><rect class="sq" style="--d:0.180s" x="1083" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.230s" x="1101" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.280s" x="1119" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.330s" x="1137" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.380s" x="1155" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.430s" x="1173" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.480s" x="1191" y="80" width="11" height="11" rx="2" fill="#E1141A"/><rect class="sq" style="--d:0.530s" x="1209" y="80" width="11" height="11" rx="2" fill="#E1141A"/>
+<text x="60" y="62" font-size="22" fill="#14152F" letter-spacing="3">PROJECTS</text>
+<text x="1220" y="62" font-size="14" fill="#5F6B7A" text-anchor="end">4 repositories</text>
+</g><rect class="sq" style="--d:0.180s" x="1083" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.230s" x="1101" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.280s" x="1119" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.330s" x="1137" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.380s" x="1155" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.430s" x="1173" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.480s" x="1191" y="80" width="11" height="11" rx="2" fill="#F7A400"/><rect class="sq" style="--d:0.530s" x="1209" y="80" width="11" height="11" rx="2" fill="#F7A400"/>
 </svg>

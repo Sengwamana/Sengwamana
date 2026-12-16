@@ -57,7 +57,7 @@ const html = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${config.name} - profile cards preview</title>
 <style>
-  :root { color-scheme: dark; --page: #0d1117; --text: #e6edf3; --muted: #8b949e; --border: #30363d; --button: #21262d; --buttonActive: #E1141A; }
+  :root { color-scheme: dark; --page: #0d1117; --text: #e6edf3; --muted: #8b949e; --border: #30363d; --button: #21262d; --buttonActive: #F7A400; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--page); color: var(--text); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   .toolbar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 12px 20px; background: rgba(13, 17, 23, .94); border-bottom: 1px solid var(--border); backdrop-filter: blur(8px); }
@@ -67,7 +67,7 @@ const html = `<!doctype html>
   .switch { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
   .switch button { appearance: none; border: 0; background: var(--button); color: var(--text); padding: 7px 13px; font: inherit; font-size: 12px; cursor: pointer; }
   .switch button + button { border-left: 1px solid var(--border); }
-  .switch button[aria-pressed="true"] { background: var(--buttonActive); color: #fff; }
+  .switch button[aria-pressed="true"] { background: var(--buttonActive); color: #14152F; }
   .switch button:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
   .preview { display: none; padding: 28px 0 72px; }
   .preview.active { display: block; }

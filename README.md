@@ -21,7 +21,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers on a log scale: 231 commits, 0 pull requests, 0 issues, 142 stars, 71 public repositories." width="49%">
+  <img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers on a log scale: 231 commits, 0 pull requests, 0 issues, 142 stars, 72 public repositories." width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">

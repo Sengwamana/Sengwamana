@@ -22,20 +22,20 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 @keyframes sweep{0%,8%{opacity:0;transform:translateX(0)}11%{opacity:1}24%{opacity:1;transform:translateX(var(--sw))}25%,100%{opacity:0;transform:translateX(var(--sw))}}
 @media (prefers-reduced-motion:reduce){.sq,.flip,.drop,.fade,.draw,.sweep,.graph{animation:none!important}.sq,.flip,.drop,.fade{opacity:1!important;transform:none!important}.draw{opacity:1!important;stroke-dashoffset:0!important}.sweep{opacity:0!important}.graph{opacity:.3!important}.graph-soft{opacity:.45!important}}
 </style></defs>
-<rect x="0" y="0" width="630" height="260" rx="18" fill="#140A0B"/>
-<rect x="0.5" y="0.5" width="629" height="259" rx="17.5" fill="none" stroke="#2E1A1C"/>
-<defs><pattern id="bgGrid-dark" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#2E1A1C" stroke-opacity="0.22" stroke-width="1"/></pattern></defs>
-<rect x="1" y="1" width="628" height="258" rx="17" fill="url(#bgGrid-dark)"/><text class="fade" style="--d:0.120s" x="40" y="57" font-size="23" fill="#FBF3EC" font-weight="700">Next-E-Commerce</text><g class="sq" style="--d:0.200s">
-<rect x="558" y="34" width="30" height="30" rx="6" fill="#9A1218"/>
-<rect x="567" y="43" width="12" height="12" rx="3" fill="#140A0B"/>
-</g><g class="fade" style="--d:0.260s"><text x="40" y="97" font-size="15.5" fill="#A98F8B">Full-stack e-commerce app built with Next.js and TypeScript.</text></g><line class="fade" style="--d:0.320s" x1="40" y1="166" x2="590" y2="166" stroke="#2E1A1C" stroke-width="1.5"/><g class="fade" style="--d:0.380s">
+<rect x="0" y="0" width="630" height="260" rx="18" fill="#080A13"/>
+<rect x="0.5" y="0.5" width="629" height="259" rx="17.5" fill="none" stroke="#252A3D"/>
+<defs><pattern id="bgGrid-dark" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#252A3D" stroke-opacity="0.22" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="628" height="258" rx="17" fill="url(#bgGrid-dark)"/><text class="fade" style="--d:0.120s" x="40" y="57" font-size="23" fill="#F1F0EA" font-weight="700">Next-E-Commerce</text><g class="sq" style="--d:0.200s">
+<rect x="558" y="34" width="30" height="30" rx="6" fill="#2E376E"/>
+<rect x="567" y="43" width="12" height="12" rx="3" fill="#080A13"/>
+</g><g class="fade" style="--d:0.260s"><text x="40" y="97" font-size="15.5" fill="#8F97AD">Full-stack e-commerce app built with Next.js and TypeScript.</text></g><line class="fade" style="--d:0.320s" x1="40" y1="166" x2="590" y2="166" stroke="#252A3D" stroke-width="1.5"/><g class="fade" style="--d:0.380s">
 <circle cx="46" cy="188" r="6" fill="#3178C6"/>
-<text x="62" y="193" font-size="14" fill="#FBF3EC">TypeScript</text>
+<text x="62" y="193" font-size="14" fill="#F1F0EA">TypeScript</text>
 </g><g class="fade" style="--d:0.440s">
-<rect x="40" y="210" width="67.2" height="26" rx="6" fill="#24100F" stroke="#2E1A1C"/>
-<text x="73.6" y="227" font-size="12" fill="#A98F8B" text-anchor="middle">nextjs</text>
+<rect x="40" y="210" width="67.2" height="26" rx="6" fill="#141A33" stroke="#252A3D"/>
+<text x="73.6" y="227" font-size="12" fill="#8F97AD" text-anchor="middle">nextjs</text>
 </g><g class="fade" style="--d:0.520s">
-<rect x="117.2" y="210" width="88.8" height="26" rx="6" fill="#24100F" stroke="#2E1A1C"/>
-<text x="161.6" y="227" font-size="12" fill="#A98F8B" text-anchor="middle">ecommerce</text>
+<rect x="117.2" y="210" width="88.8" height="26" rx="6" fill="#141A33" stroke="#252A3D"/>
+<text x="161.6" y="227" font-size="12" fill="#8F97AD" text-anchor="middle">ecommerce</text>
 </g>
 </svg>

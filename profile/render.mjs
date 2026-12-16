@@ -33,57 +33,61 @@ function getLinks() {
     .filter((link) => link.href);
 }
 
+// Tokens follow the Ice Tech Rwanda website: cool paper surfaces, navy ink,
+// an indigo square ramp, and gold as the single highlight.
 const THEMES = {
   light: {
     name: 'light',
-    bg: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    muted: '#7A5E5A',
-    accent: '#E1141A',
-    shades: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
+    bg: '#F6F6F8',
+    border: '#E3E6ED',
+    text: '#14152F',
+    muted: '#5F6B7A',
+    accent: '#8A5800',
+    accentFill: '#F7A400',
+    shades: ['#E5E8F0', '#CBD1DF', '#8E97E0', '#3D44B8', '#191D88'],
     photo: [
-      '#F1E2DD',
-      '#F7C6BF',
-      '#F4A9A2',
-      '#F08A80',
-      '#EB6259',
-      '#E1141A',
-      '#B90F15',
-      '#9A0B10'
+      '#EEF2FB',
+      '#CBD1DF',
+      '#A8B1FF',
+      '#7E88E8',
+      '#4E59D0',
+      '#2E36B0',
+      '#191D88',
+      '#14152F'
     ],
     languages: [
-      '#9A0B10',
-      '#B60F15',
-      '#D11117',
-      '#E1141A',
-      '#E93B3F',
-      '#EE6564',
-      '#F08A80',
-      '#F4A9A2',
-      '#F7C6BF',
-      '#F9DAD5'
+      '#191D88',
+      '#2329A0',
+      '#2E36B0',
+      '#3D44B8',
+      '#4E59D0',
+      '#646FE0',
+      '#7E88E8',
+      '#9AA3F2',
+      '#B9C0FA',
+      '#D5DAF7'
     ]
   },
   dark: {
     name: 'dark',
-    bg: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    muted: '#A98F8B',
-    accent: '#FF5A5E',
-    shades: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
+    bg: '#080A13',
+    border: '#252A3D',
+    text: '#F1F0EA',
+    muted: '#8F97AD',
+    accent: '#F5B84E',
+    accentFill: '#F7A400',
+    shades: ['#141A33', '#1B2035', '#2E376E', '#5A66D6', '#A8B1FF'],
     languages: [
-      '#FF5A5E',
-      '#F23B40',
-      '#E1141A',
-      '#C01218',
-      '#9A1218',
-      '#7A1016',
-      '#5A0D12',
-      '#461016',
-      '#321413',
-      '#24100F'
+      '#A8B1FF',
+      '#919CFF',
+      '#7B87F4',
+      '#6773E5',
+      '#5560D0',
+      '#444FB8',
+      '#35409E',
+      '#293384',
+      '#20296A',
+      '#1A2254'
     ]
   }
 };
@@ -596,7 +600,7 @@ async function renderHeader(theme) {
     for (let x = 0; x < cols; x += 1) {
       if (nameRows[y][x] !== 1) continue;
       const delay = 0.6 + (x / Math.max(1, cols - 1)) * 0.56;
-      nameForeground += `<rect class="sq" ${animStyle(delay)} x="${x * namePitch}" y="${y * namePitch}" width="${nameCell}" height="${nameCell}" rx="3" fill="${theme.accent}"/>`;
+      nameForeground += `<rect class="sq" ${animStyle(delay)} x="${x * namePitch}" y="${y * namePitch}" width="${nameCell}" height="${nameCell}" rx="3" fill="${theme.accentFill}"/>`;
     }
   }
   nameForeground += '</g>';
@@ -716,7 +720,7 @@ async function renderStack(theme) {
     g += `<g transform="translate(${x},${y})"><g class="flip" ${animStyle(delay)}>
 <rect x="0" y="0" width="${tile}" height="${tile}" rx="15" fill="${theme.shades[0]}" fill-opacity="0.55"/>
 <rect x="0.5" y="0.5" width="${tile - 1}" height="${tile - 1}" rx="14.5" fill="none" stroke="${theme.border}"/>
-<rect x="14" y="14" width="8" height="8" rx="2" fill="${theme.shades[3]}" fill-opacity="0.8"/>
+<rect x="14" y="14" width="8" height="8" rx="2" fill="${theme.accentFill}" fill-opacity="0.8"/>
 ${logoMarkup(icon, tile / 2 - 18, 26, 36, theme.text)}
 <text x="${tile / 2}" y="101" font-size="14" fill="${theme.text}" text-anchor="middle">${esc(label)}</text>
 </g></g>`;
@@ -950,7 +954,7 @@ async function renderStreak(theme) {
 
       if (day.date && streakOrder.has(day.date)) {
         const streakDelay = 0.95 + streakOrder.get(day.date) * streakStep;
-        streakOverlay += `<g class="sq" ${animStyle(streakDelay)}><rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${theme.accent}"/><rect x="${x + 4}" y="${y + 4}" width="4" height="4" rx="1" fill="#FFFFFF" fill-opacity="0.45"/></g>`;
+        streakOverlay += `<g class="sq" ${animStyle(streakDelay)}><rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${theme.accentFill}"/><rect x="${x + 4}" y="${y + 4}" width="4" height="4" rx="1" fill="#FFFFFF" fill-opacity="0.45"/></g>`;
       }
     }
   });
@@ -1012,7 +1016,7 @@ async function renderProjectsHeading(theme) {
 <text x="${w - 60}" y="62" font-size="14" fill="${theme.muted}" text-anchor="end">${count} ${count === 1 ? 'repository' : 'repositories'}</text>
 </g>`;
   for (let index = 0; index < 8; index += 1) {
-    g += `<rect class="sq" ${animStyle(0.18 + index * 0.05)} x="${w - 60 - 8 * 18 + 7 + index * 18}" y="80" width="11" height="11" rx="2" fill="${theme.shades[3]}"/>`;
+    g += `<rect class="sq" ${animStyle(0.18 + index * 0.05)} x="${w - 60 - 8 * 18 + 7 + index * 18}" y="80" width="11" height="11" rx="2" fill="${theme.accentFill}"/>`;
   }
   return {
     svg: await svgShell({ w, h, theme, body: g }),
@@ -1131,7 +1135,7 @@ async function renderFooter(theme) {
   for (let index = 0; index < cells; index += 1) {
     const x = barX + index * pitch;
     g += `<rect class="fade" ${animStyle(0.12)} x="${x}" y="${barY}" width="${cell}" height="${cell}" rx="4" fill="${theme.shades[0]}"/>`;
-    g += `<rect class="sq" ${animStyle(0.18 + index * 0.028)} x="${x}" y="${barY}" width="${cell}" height="${cell}" rx="4" fill="${theme.shades[3]}"/>`;
+    g += `<rect class="sq" ${animStyle(0.18 + index * 0.028)} x="${x}" y="${barY}" width="${cell}" height="${cell}" rx="4" fill="${theme.accentFill}"/>`;
   }
 
   g += `<text class="fade" ${animStyle(2.24)} x="${w - 50}" y="${barY + 16}" font-size="17" fill="${theme.accent}" text-anchor="end">Everything up-to-date</text>`;

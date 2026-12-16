@@ -22,48 +22,48 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 @keyframes sweep{0%,8%{opacity:0;transform:translateX(0)}11%{opacity:1}24%{opacity:1;transform:translateX(var(--sw))}25%,100%{opacity:0;transform:translateX(var(--sw))}}
 @media (prefers-reduced-motion:reduce){.sq,.flip,.drop,.fade,.draw,.sweep,.graph{animation:none!important}.sq,.flip,.drop,.fade{opacity:1!important;transform:none!important}.draw{opacity:1!important;stroke-dashoffset:0!important}.sweep{opacity:0!important}.graph{opacity:.3!important}.graph-soft{opacity:.45!important}}
 </style></defs>
-<rect x="0" y="0" width="1280" height="338" rx="18" fill="#140A0B"/>
-<rect x="0.5" y="0.5" width="1279" height="337" rx="17.5" fill="none" stroke="#2E1A1C"/>
-<defs><pattern id="bgGrid-dark" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#2E1A1C" stroke-opacity="0.22" stroke-width="1"/></pattern></defs>
-<rect x="1" y="1" width="1278" height="336" rx="17" fill="url(#bgGrid-dark)"/><text class="fade" style="--d:0.080s" x="66" y="52" font-size="18" fill="#A98F8B" letter-spacing="3">ABOUT / GIT LOG</text><line class="draw" x1="66" y1="106" x2="66" y2="268" stroke="#9A1218" stroke-width="2.5" stroke-linecap="round" style="--len:162;--d:0.3s"/><g class="sq" style="--d:0.420s">
-<rect x="59" y="99" width="14" height="14" rx="3" fill="#E1141A"/>
-<rect x="63" y="103" width="6" height="6" rx="1" fill="#140A0B"/>
-<rect x="64.5" y="104.5" width="3" height="3" rx="0.5" fill="#E1141A"/>
-<line x1="75" y1="106" x2="90" y2="106" stroke="#9A1218" stroke-width="2" stroke-linecap="round"/>
+<rect x="0" y="0" width="1280" height="338" rx="18" fill="#080A13"/>
+<rect x="0.5" y="0.5" width="1279" height="337" rx="17.5" fill="none" stroke="#252A3D"/>
+<defs><pattern id="bgGrid-dark" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#252A3D" stroke-opacity="0.22" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="1278" height="336" rx="17" fill="url(#bgGrid-dark)"/><text class="fade" style="--d:0.080s" x="66" y="52" font-size="18" fill="#8F97AD" letter-spacing="3">ABOUT / GIT LOG</text><line class="draw" x1="66" y1="106" x2="66" y2="268" stroke="#2E376E" stroke-width="2.5" stroke-linecap="round" style="--len:162;--d:0.3s"/><g class="sq" style="--d:0.420s">
+<rect x="59" y="99" width="14" height="14" rx="3" fill="#5A66D6"/>
+<rect x="63" y="103" width="6" height="6" rx="1" fill="#080A13"/>
+<rect x="64.5" y="104.5" width="3" height="3" rx="0.5" fill="#5A66D6"/>
+<line x1="75" y1="106" x2="90" y2="106" stroke="#2E376E" stroke-width="2" stroke-linecap="round"/>
 </g><g class="fade" style="--d:0.460s">
-<text x="98" y="112" font-size="19" fill="#A98F8B">*</text>
-<text x="120" y="112" font-size="19" fill="#FF5A5E">9381f2a</text>
-<text x="210" y="112" font-size="19" fill="#FBF3EC">building cinematic web experiences at Ice Tech Rwanda<tspan fill="#A98F8B"> (</tspan><tspan fill="#FF5A5E">HEAD -&gt; main</tspan><tspan fill="#A98F8B">)</tspan></text>
-<text x="1230" y="111" font-size="17" fill="#A98F8B" text-anchor="end">today</text>
+<text x="98" y="112" font-size="19" fill="#8F97AD">*</text>
+<text x="120" y="112" font-size="19" fill="#F5B84E">9381f2a</text>
+<text x="210" y="112" font-size="19" fill="#F1F0EA">building cinematic web experiences at Ice Tech Rwanda<tspan fill="#8F97AD"> (</tspan><tspan fill="#F5B84E">HEAD -&gt; main</tspan><tspan fill="#8F97AD">)</tspan></text>
+<text x="1230" y="111" font-size="17" fill="#8F97AD" text-anchor="end">today</text>
 </g><g class="sq" style="--d:0.820s">
-<rect x="59" y="153" width="14" height="14" rx="3" fill="#E1141A"/>
-<rect x="63" y="157" width="6" height="6" rx="1" fill="#140A0B"/>
-<rect x="64.5" y="158.5" width="3" height="3" rx="0.5" fill="#E1141A"/>
-<line x1="75" y1="160" x2="90" y2="160" stroke="#9A1218" stroke-width="2" stroke-linecap="round"/>
+<rect x="59" y="153" width="14" height="14" rx="3" fill="#5A66D6"/>
+<rect x="63" y="157" width="6" height="6" rx="1" fill="#080A13"/>
+<rect x="64.5" y="158.5" width="3" height="3" rx="0.5" fill="#5A66D6"/>
+<line x1="75" y1="160" x2="90" y2="160" stroke="#2E376E" stroke-width="2" stroke-linecap="round"/>
 </g><g class="fade" style="--d:0.860s">
-<text x="98" y="166" font-size="19" fill="#A98F8B">*</text>
-<text x="120" y="166" font-size="19" fill="#FF5A5E">cb87bc6</text>
-<text x="210" y="166" font-size="19" fill="#FBF3EC">learning deeper Web3 and AI systems for African products</text>
-<text x="1230" y="165" font-size="17" fill="#A98F8B" text-anchor="end">this week</text>
+<text x="98" y="166" font-size="19" fill="#8F97AD">*</text>
+<text x="120" y="166" font-size="19" fill="#F5B84E">cb87bc6</text>
+<text x="210" y="166" font-size="19" fill="#F1F0EA">learning deeper Web3 and AI systems for African products</text>
+<text x="1230" y="165" font-size="17" fill="#8F97AD" text-anchor="end">this week</text>
 </g><g class="sq" style="--d:1.220s">
-<rect x="59" y="207" width="14" height="14" rx="3" fill="#E1141A"/>
-<rect x="63" y="211" width="6" height="6" rx="1" fill="#140A0B"/>
-<rect x="64.5" y="212.5" width="3" height="3" rx="0.5" fill="#E1141A"/>
-<line x1="75" y1="214" x2="90" y2="214" stroke="#9A1218" stroke-width="2" stroke-linecap="round"/>
+<rect x="59" y="207" width="14" height="14" rx="3" fill="#5A66D6"/>
+<rect x="63" y="211" width="6" height="6" rx="1" fill="#080A13"/>
+<rect x="64.5" y="212.5" width="3" height="3" rx="0.5" fill="#5A66D6"/>
+<line x1="75" y1="214" x2="90" y2="214" stroke="#2E376E" stroke-width="2" stroke-linecap="round"/>
 </g><g class="fade" style="--d:1.260s">
-<text x="98" y="220" font-size="19" fill="#A98F8B">*</text>
-<text x="120" y="220" font-size="19" fill="#FF5A5E">1b3ec0a</text>
-<text x="210" y="220" font-size="19" fill="#FBF3EC">shipped Global Line Safaris tourism platform</text>
-<text x="1230" y="219" font-size="17" fill="#A98F8B" text-anchor="end">last month</text>
+<text x="98" y="220" font-size="19" fill="#8F97AD">*</text>
+<text x="120" y="220" font-size="19" fill="#F5B84E">1b3ec0a</text>
+<text x="210" y="220" font-size="19" fill="#F1F0EA">shipped Global Line Safaris tourism platform</text>
+<text x="1230" y="219" font-size="17" fill="#8F97AD" text-anchor="end">last month</text>
 </g><g class="sq" style="--d:1.620s">
-<rect x="59" y="261" width="14" height="14" rx="3" fill="#E1141A"/>
-<rect x="63" y="265" width="6" height="6" rx="1" fill="#140A0B"/>
-<rect x="64.5" y="266.5" width="3" height="3" rx="0.5" fill="#E1141A"/>
-<line x1="75" y1="268" x2="90" y2="268" stroke="#9A1218" stroke-width="2" stroke-linecap="round"/>
+<rect x="59" y="261" width="14" height="14" rx="3" fill="#5A66D6"/>
+<rect x="63" y="265" width="6" height="6" rx="1" fill="#080A13"/>
+<rect x="64.5" y="266.5" width="3" height="3" rx="0.5" fill="#5A66D6"/>
+<line x1="75" y1="268" x2="90" y2="268" stroke="#2E376E" stroke-width="2" stroke-linecap="round"/>
 </g><g class="fade" style="--d:1.660s">
-<text x="98" y="274" font-size="19" fill="#A98F8B">*</text>
-<text x="120" y="274" font-size="19" fill="#FF5A5E">4886cef</text>
-<text x="210" y="274" font-size="19" fill="#FBF3EC">started building in public and never looked back</text>
-<text x="1230" y="273" font-size="17" fill="#A98F8B" text-anchor="end">2024</text>
+<text x="98" y="274" font-size="19" fill="#8F97AD">*</text>
+<text x="120" y="274" font-size="19" fill="#F5B84E">4886cef</text>
+<text x="210" y="274" font-size="19" fill="#F1F0EA">started building in public and never looked back</text>
+<text x="1230" y="273" font-size="17" fill="#8F97AD" text-anchor="end">2024</text>
 </g>
 </svg>
